@@ -1,2 +1,2 @@
 <?php
-echo "Bienvenue sur NotreProjetSIL - Module Gestion de bibliotheque";
+echo "Bienvenue sur GestBibliotheque";
